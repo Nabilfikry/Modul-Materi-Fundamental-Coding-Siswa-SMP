@@ -211,7 +211,7 @@ Syarat algoritma yang baik:
 
 ## 1.6 Konsep Urutan (Sequence) dalam Instruksi
 
-Dalam coding, komputer membaca instruksi dari **atas ke bawah**, **satu per satu**, **tidak ada yang dilewati**.
+Dalam dunia coding, komputer membaca instruksi dari **atas ke bawah**, **satu per satu**, **tidak ada yang dilewati**.
 
 ```
 Instruksi 1  ← dikerjakan pertama
