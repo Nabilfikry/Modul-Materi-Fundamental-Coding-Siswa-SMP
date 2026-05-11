@@ -1,5 +1,6 @@
 # 🖥️ MODUL FUNDAMENTAL CODING
-### *Untuk Pelajar SMP — Belajar Coding itu Seru!*
+
+### *Untuk Pelajar SMP - Belajar Coding itu Seru!*
 
 > **"Coding bukan sihir. Ini cuma cara kamu ngobrol sama komputer."**
 
@@ -28,9 +29,11 @@
 ```
 
 ---
+
 ---
 
 # BAB 1
+
 # 🌍 Masuk ke Dunia Coding & Computational Thinking
 
 > *"Setiap aplikasi di HP kamu, setiap game yang kamu mainkan — semuanya dimulai dari seseorang yang duduk dan mulai menulis kode."*
@@ -39,15 +42,15 @@
 
 ## 1.1 Apa itu Coding?
 
-Bayangkan kamu punya robot pelayan di rumah.  
-Robot itu **tidak bisa menebak keinginanmu**.  
+Bayangkan kamu punya robot pelayan di rumah.
+Robot itu **tidak bisa menebak keinginanmu**.
 Kamu harus memberi tahu **setiap langkah dengan jelas**.
 
 > **"Ambilkan minum dong."** ❌ *(Robot bingung — minum apa? Di mana? Gimana caranya?)*
 
 > **"Pergi ke dapur → Buka kulkas → Ambil botol air → Tutup kulkas → Bawa ke sini."** ✅
 
-**Itulah coding.**  
+**Itulah coding.**
 Coding adalah cara kita **memberikan instruksi kepada komputer** agar komputer tahu persis apa yang harus dilakukan, langkah demi langkah.
 
 [gambar ilustrasi robot menerima instruksi langkah demi langkah dari seorang anak, dengan balon teks berisi perintah yang jelas dan terurut]
@@ -65,8 +68,8 @@ Coding adalah cara kita **memberikan instruksi kepada komputer** agar komputer t
 | Lambat tapi fleksibel | Sangat cepat tapi kaku |
 | Bisa salah ingat | Tidak pernah salah hitung |
 
-Komputer hanya melakukan **persis apa yang diperintahkan**.  
-Kalau instruksinya salah → hasilnya salah.  
+Komputer hanya melakukan **persis apa yang diperintahkan**.
+Kalau instruksinya salah → hasilnya salah.
 Kalau instruksinya benar → hasilnya sempurna, jutaan kali berturut-turut!
 
 ---
@@ -91,7 +94,7 @@ Langkah:
 8. Matikan kompor
 ```
 
-Kalau kamu skip langkah nomor 1 — kompor belum nyala, telurnya tidak akan matang.  
+Kalau kamu skip langkah nomor 1 — kompor belum nyala, telurnya tidak akan matang.
 Kalau kamu balik urutan langkah 2 dan 4 — telur dimasukkan sebelum minyak → wajan lengket, hasilnya berantakan!
 
 **Urutan sangat penting dalam coding.**
@@ -118,7 +121,7 @@ Coba hitung — dalam 1 hari, berapa kali kamu pakai teknologi?
 
 ## 1.4 Computational Thinking — Cara Berpikir seperti Programmer 🧠
 
-Sebelum menulis kode, programmer harus **berpikir dengan cara tertentu**.  
+Sebelum menulis kode, programmer harus **berpikir dengan cara tertentu**.
 Cara berpikir ini disebut **Computational Thinking** — dan kamu bisa melatihnya!
 
 Ada **4 keterampilan utama**:
@@ -131,7 +134,7 @@ Ada **4 keterampilan utama**:
 
 **Contoh:** Kamu diminta membuat website sekolah.
 
-Masalah besarnya terasa menakutkan!  
+Masalah besarnya terasa menakutkan!
 Tapi kalau dipecah:
 
 ```
@@ -157,7 +160,7 @@ Tiba-tiba jadi kelihatan lebih mudah! Kerjakan satu per satu.
 
 **Contoh:** Kamu diminta membuat daftar nilai 30 siswa.
 
-Alih-alih menulis kode untuk setiap siswa satu per satu, kamu menyadari:  
+Alih-alih menulis kode untuk setiap siswa satu per satu, kamu menyadari:
 *"Oh, prosesnya sama untuk semua siswa — tinggal diulang 30 kali!"*
 
 Itulah pengenalan pola → hemat waktu, hemat kode!
@@ -170,7 +173,7 @@ Itulah pengenalan pola → hemat waktu, hemat kode!
 
 **Contoh:** Kamu membuat game lari.
 
-Detail yang **penting**: posisi karakter, rintangan, skor  
+Detail yang **penting**: posisi karakter, rintangan, skor
 Detail yang **tidak penting** untuk sekarang: warna sepatu karakter, bentuk awan di latar belakang
 
 Abstraksi membantu kamu tidak tenggelam dalam hal-hal kecil.
@@ -200,6 +203,7 @@ Abstraksi membantu kamu tidak tenggelam dalam hal-hal kecil.
 **Algoritma** adalah **kumpulan instruksi yang jelas, berurutan, dan terbatas** untuk menyelesaikan suatu masalah.
 
 Syarat algoritma yang baik:
+
 - ✅ **Jelas** — tidak ambigu
 - ✅ **Berurutan** — ada urutan yang logis
 - ✅ **Terbatas** — ada titik akhirnya
@@ -250,17 +254,18 @@ Tidak mungkin langkah 5 terjadi sebelum langkah 1!
 
 ## 🏋️ Latihan Bab 1
 
-**Latihan 1 — Buat Algoritma Harianmu**  
+**Latihan 1 — Buat Algoritma Harianmu**
 Tuliskan algoritma untuk salah satu kegiatan berikut (minimal 6 langkah):
+
 - Cara menyiapkan tas sekolah
 - Cara membuat mie instan
 - Cara transfer pulsa ke teman
 
-**Latihan 2 — Dekomposisi**  
-Pecah masalah berikut menjadi bagian-bagian kecil:  
+**Latihan 2 — Dekomposisi**
+Pecah masalah berikut menjadi bagian-bagian kecil:
 *"Membuat video pendek untuk diunggah ke media sosial"*
 
-**Latihan 3 — Temukan Kesalahan Urutan**  
+**Latihan 3 — Temukan Kesalahan Urutan**
 Urutan di bawah ini ada yang salah. Temukan dan perbaiki!
 
 ```
@@ -271,9 +276,11 @@ Urutan di bawah ini ada yang salah. Temukan dan perbaiki!
 ```
 
 ---
+
 ---
 
 # BAB 2
+
 # 🔁 Urutan & Perulangan — Dasar Logika
 
 > *"Kalau kamu bisa menyuruh komputer melakukan sesuatu 1000 kali tanpa bosan — kamu sudah berpikir seperti programmer."*
@@ -304,6 +311,7 @@ Algoritma Mandi yang SALAH:
 Apa yang terjadi? Kamu mengeringkan badan **sebelum mandi** — tidak masuk akal!
 
 Urutan yang benar:
+
 ```
 1. Masuk kamar mandi
 2. Nyalakan shower
@@ -323,19 +331,23 @@ Urutan yang benar:
 Perhatikan dua versi program ini:
 
 **Versi A:**
+
 ```
 skor = 0
 skor = skor + 10
 tampilkan skor
 ```
+
 *Hasil: 10* ✅
 
 **Versi B:**
+
 ```
 tampilkan skor
 skor = 0
 skor = skor + 10
 ```
+
 *Hasil: Error! (skor belum ada waktu ditampilkan)* ❌
 
 Urutan yang berbeda → hasil yang berbeda!
@@ -354,7 +366,7 @@ Cara cerdas: *"Tolong tulis kalimat ini 100 kali."*
 
 **Itulah konsep perulangan (loop) dalam coding.**
 
-Daripada menulis instruksi yang sama berkali-kali, kita cukup bilang:  
+Daripada menulis instruksi yang sama berkali-kali, kita cukup bilang:
 *"Lakukan ini sebanyak X kali"* atau *"Lakukan ini selama kondisi tertentu terpenuhi."*
 
 [gambar ilustrasi panah melingkar (loop) dengan counter yang menunjukkan angka 1, 2, 3... hingga 100, di tengahnya ada tulisan "kerjakan instruksi ini"]
@@ -368,6 +380,7 @@ Daripada menulis instruksi yang sama berkali-kali, kita cukup bilang:
 Digunakan ketika kamu **sudah tahu berapa kali** perulangan terjadi.
 
 **Contoh kehidupan nyata:**
+
 - Lakukan push-up **10 kali**
 - Cetak undangan untuk **50 orang**
 - Kirim pengingat ke **semua 30 siswa**
@@ -386,7 +399,7 @@ Selamat pagi!
 Selamat pagi!
 ```
 
-Bayangkan tanpa loop — kamu harus menulis `Cetak "Selamat pagi!"` sebanyak 5 baris!  
+Bayangkan tanpa loop — kamu harus menulis `Cetak "Selamat pagi!"` sebanyak 5 baris!
 Kalau 5 juta kali? Mustahil tanpa loop!
 
 ---
@@ -396,6 +409,7 @@ Kalau 5 juta kali? Mustahil tanpa loop!
 Digunakan ketika perulangan terjadi **sampai suatu kondisi terpenuhi** — kamu tidak tahu pasti berapa kali.
 
 **Contoh kehidupan nyata:**
+
 - Aduk adonan **sampai kalis**
 - Tunggu antrian **sampai nomor kamu dipanggil**
 - Isi formulir **sampai semua kolom terisi**
@@ -452,7 +466,7 @@ Halo
 
 ## 🏋️ Latihan Bab 2
 
-**Latihan 1 — Urutkan dengan Benar**  
+**Latihan 1 — Urutkan dengan Benar**
 Urutkan langkah-langkah berikut dengan benar:
 
 ```
@@ -463,12 +477,13 @@ D. Cari nama teman
 E. Tap icon aplikasi di HP
 ```
 
-**Latihan 2 — Tulis Pseudocode Loop**  
+**Latihan 2 — Tulis Pseudocode Loop**
 Tulis pseudocode untuk:
+
 1. Mencetak angka 1 sampai 10
 2. Menyanyikan "Selamat Ulang Tahun" 3 kali untuk 3 teman berbeda
 
-**Latihan 3 — Temukan Infinite Loop**  
+**Latihan 3 — Temukan Infinite Loop**
 Pseudocode mana yang akan menjadi infinite loop? Mengapa?
 
 ```
@@ -480,9 +495,11 @@ SELAMA nilai < 10:     SELAMA nilai > 0:
 ```
 
 ---
+
 ---
 
 # BAB 3
+
 # 🔀 Percabangan — Logika Jika–Maka
 
 > *"Hidup penuh dengan pilihan. Coding juga. Di sinilah program mulai 'berpikir'."*
@@ -525,18 +542,20 @@ Dalam coding, kita menulis logika ini dengan **sangat presisi**.
 Bentuk paling sederhana: **lakukan sesuatu HANYA JIKA kondisi terpenuhi**.
 
 **Struktur:**
+
 ```
 JIKA [kondisi] MAKA:
     [instruksi yang dijalankan]
 ```
 
 **Contoh:**
+
 ```
 JIKA nilai >= 75 MAKA:
     Tampilkan "Selamat, kamu lulus!"
 ```
 
-Apa yang terjadi kalau nilai = 80? → Muncul pesan "Selamat, kamu lulus!"  
+Apa yang terjadi kalau nilai = 80? → Muncul pesan "Selamat, kamu lulus!"
 Apa yang terjadi kalau nilai = 60? → Tidak ada yang terjadi. Program lanjut.
 
 [gambar flowchart dengan kotak berlian (diamond) di tengah bertuliskan "nilai >= 75?", panah "Ya" menuju kotak "Tampilkan Selamat", panah "Tidak" langsung menuju ke akhir]
@@ -548,6 +567,7 @@ Apa yang terjadi kalau nilai = 60? → Tidak ada yang terjadi. Program lanjut.
 Seringkali kita ingin melakukan **satu hal jika kondisi terpenuhi, dan hal lain jika tidak**.
 
 **Struktur:**
+
 ```
 JIKA [kondisi] MAKA:
     [instruksi kalau kondisi BENAR]
@@ -556,6 +576,7 @@ KALAU TIDAK:
 ```
 
 **Contoh 1 — Nilai:**
+
 ```
 JIKA nilai >= 75 MAKA:
     Tampilkan "LULUS"
@@ -564,6 +585,7 @@ KALAU TIDAK:
 ```
 
 **Contoh 2 — Game:**
+
 ```
 JIKA nyawa_pemain > 0 MAKA:
     Lanjutkan permainan
@@ -572,6 +594,7 @@ KALAU TIDAK:
 ```
 
 **Contoh 3 — Login:**
+
 ```
 JIKA password_benar MAKA:
     Buka halaman utama
@@ -588,6 +611,7 @@ KALAU TIDAK:
 Kadang kondisinya lebih dari dua kemungkinan. Kita bisa "menumpuk" percabangan:
 
 **Contoh — Kategori Nilai:**
+
 ```
 JIKA nilai >= 90 MAKA:
     Tampilkan "A — Istimewa!"
@@ -633,15 +657,16 @@ Lihat bagaimana percabangan bisa menciptakan sistem yang **cerdas**!
 
 ## 🏋️ Latihan Bab 3
 
-**Latihan 1 — Terjemahkan ke Kehidupan Nyata**  
+**Latihan 1 — Terjemahkan ke Kehidupan Nyata**
 Buat 3 contoh IF–ELSE dari kehidupan sehari-harimu (bukan dari modul ini)!
 
-**Latihan 2 — Tulis Pseudocode**  
+**Latihan 2 — Tulis Pseudocode**
 Tulis pseudocode untuk:
+
 - Sistem lampu lalu lintas (merah/kuning/hijau)
 - Rekomendasi baju berdasarkan cuaca
 
-**Latihan 3 — Debug Percabangan Ini**  
+**Latihan 3 — Debug Percabangan Ini**
 Apa yang salah dari kode berikut? Perbaiki!
 
 ```
@@ -652,9 +677,11 @@ KALAU TIDAK:
 ```
 
 ---
+
 ---
 
 # BAB 4
+
 # 📦 Variabel — Penyimpanan Data
 
 > *"Komputer tanpa variabel seperti matematika tanpa angka — tidak bisa menghitung apa-apa."*
@@ -666,6 +693,7 @@ KALAU TIDAK:
 **Data** adalah informasi yang bisa disimpan dan diolah oleh komputer.
 
 Contoh data di sekitar kita:
+
 - Nama kamu → data teks
 - Nilaimu di matematika → data angka
 - Apakah kamu hadir hari ini → data ya/tidak
@@ -680,12 +708,14 @@ Komputer menyimpan semua ini dalam **memori** — dan untuk mengaksesnya, kita b
 Bayangkan komputer punya rak dengan banyak **kotak berlabel**.
 
 Setiap kotak punya:
+
 - **Nama label** → nama variabel (untuk mengidentifikasi)
 - **Isi** → nilai yang disimpan
 
 [gambar ilustrasi rak dengan beberapa kotak berlabel: kotak pertama bertuliskan "nama" berisi "Budi", kotak kedua "nilai" berisi "85", kotak ketiga "sudah_makan" berisi "Ya", kotak keempat kosong dan bertanda tanya]
 
 **Cara membuat variabel:**
+
 ```
 nama = "Budi"
 nilai = 85
@@ -694,6 +724,7 @@ jumlah_apel = 0
 ```
 
 Sekarang komputer tahu:
+
 - Ada kotak bernama `nama` yang berisi teks "Budi"
 - Ada kotak bernama `nilai` yang berisi angka 85
 - Ada kotak bernama `sudah_makan` yang berisi nilai benar/salah
@@ -737,6 +768,7 @@ skor = skor - 20      ← kena penalti
 ## 4.5 Contoh Penggunaan Sederhana
 
 ### 🎮 Game Score Tracker
+
 ```
 nama_pemain = "Aditya"
 skor = 0
@@ -760,6 +792,7 @@ Tampilkan "Skor terkini: " + skor
 ---
 
 ### 📊 Kalkulator Nilai Rata-rata
+
 ```
 nilai_matematika = 85
 nilai_ipa = 90
@@ -774,6 +807,7 @@ Tampilkan "Nilai rata-rata: " + rata_rata
 ---
 
 ### 🛒 Keranjang Belanja Sederhana
+
 ```
 harga_buku = 25000
 harga_pensil = 5000
@@ -794,10 +828,12 @@ Tampilkan "Total yang harus dibayar: Rp" + total_bayar
 Tidak sembarang nama boleh digunakan! Ada aturannya:
 
 ✅ **Boleh:**
+
 - `nama_siswa` (huruf, angka, underscore)
 - `skor1`, `nilai_akhir`, `totalHarga`
 
 ❌ **Tidak boleh:**
+
 - `1nama` (mulai dengan angka)
 - `nilai siswa` (ada spasi)
 - `harga!` (ada karakter khusus)
@@ -819,10 +855,10 @@ Tidak sembarang nama boleh digunakan! Ada aturannya:
 
 ## 🏋️ Latihan Bab 4
 
-**Latihan 1 — Buat Variabel**  
+**Latihan 1 — Buat Variabel**
 Buat variabel untuk menyimpan informasi tentang dirimu sendiri (minimal 5 variabel dengan tipe yang berbeda-beda)!
 
-**Latihan 2 — Telusuri Nilai**  
+**Latihan 2 — Telusuri Nilai**
 Ikuti eksekusi program ini dan catat nilai variabel di setiap langkah:
 
 ```
@@ -834,15 +870,18 @@ y = x - z
 Tampilkan x, y, z
 ```
 
-**Latihan 3 — Buat Program**  
+**Latihan 3 — Buat Program**
 Buat pseudocode program yang menghitung:
+
 - Luas dan keliling persegi panjang
 - (Gunakan variabel untuk panjang, lebar, luas, dan keliling)
 
 ---
+
 ---
 
 # BAB 5
+
 # 🔍 Debugging — Mencari & Memperbaiki Kesalahan
 
 > *"Setiap programmer, dari pemula sampai yang berpengalaman 20 tahun, pasti pernah menghabiskan berjam-jam mencari bug. Itu bukan tanda kamu payah — itu justru tanda kamu programmer asli!"*
@@ -856,9 +895,9 @@ Kenapa kesalahan dalam program disebut **"bug"** (serangga)?
 **Ada kisah nyata di balik ini!**
 
 > Pada tahun 1947, komputer pertama bernama Mark II di Harvard mengalami kerusakan. Setelah diselidiki, ditemukan seekor **ngengat yang nyangkut di komponen komputer** — menyebabkan hubungan pendek!
-> 
+>
 > Insinyur Grace Hopper menempelkan ngengat tersebut di buku catatan dan menulis: *"First actual case of bug being found."*
-> 
+>
 > Sejak saat itu, kesalahan dalam program disebut **bug**, dan proses mencarinya disebut **debugging**!
 
 [gambar foto atau ilustrasi retro dari buku catatan Grace Hopper tahun 1947 yang menunjukkan ngengat yang ditempel dengan tulisan tangan "First actual bug found"]
@@ -870,6 +909,7 @@ Kenapa kesalahan dalam program disebut **"bug"** (serangga)?
 **Debugging** adalah proses **mencari, mengidentifikasi, dan memperbaiki bug** dalam program.
 
 Ini seperti menjadi **detektif program** — kamu harus:
+
 1. Menyadari ada yang tidak beres
 2. Mencari letak masalahnya
 3. Memahami kenapa itu terjadi
@@ -887,6 +927,7 @@ Ini seperti menjadi **detektif program** — kamu harus:
 Instruksi yang benar tapi **urutannya salah**.
 
 **Contoh:**
+
 ```
 PROGRAM YANG SALAH:
 1. Tampilkan total
@@ -916,6 +957,7 @@ Program **berjalan tanpa error**, tapi hasilnya **salah** karena logikanya kelir
 Ini yang paling berbahaya — komputer tidak tahu ada yang salah karena instruksinya valid!
 
 **Contoh:**
+
 ```
 PROGRAM YANG SALAH (menghitung luas segitiga):
 alas = 10
@@ -961,6 +1003,7 @@ Tampilkan "Halo"
 ### Langkah 1: Baca Error Message
 
 Kalau ada pesan error, **baca dengan teliti!** Biasanya ada petunjuk tentang:
+
 - Di baris mana errornya
 - Apa jenis errornya
 
@@ -969,6 +1012,7 @@ Kalau ada pesan error, **baca dengan teliti!** Biasanya ada petunjuk tentang:
 Ikuti program **dari baris pertama**, bayangkan kamu adalah komputer, dan catat nilai setiap variabel.
 
 **Contoh Tracing:**
+
 ```
 skor = 0          ← skor: 0
 skor = skor + 5   ← skor: 5
@@ -1039,7 +1083,7 @@ JIKA nilai >= 75 MAKA:   ← >= berarti 75 ke atas, termasuk 75
 
 ## 🏋️ Latihan Bab 5
 
-**Latihan 1 — Identifikasi Jenis Bug**  
+**Latihan 1 — Identifikasi Jenis Bug**
 Tentukan jenis bug (Sequence/Logic/Syntax) dari setiap program berikut:
 
 ```
@@ -1059,7 +1103,7 @@ nama = Budi
 Tampilkan nama
 ```
 
-**Latihan 2 — Debug Program Ini**  
+**Latihan 2 — Debug Program Ini**
 Temukan dan perbaiki semua bug:
 
 ```
@@ -1073,7 +1117,7 @@ rata-rata = nilai1 + nilai2 + nilai3 / 3
 
 *(Ada 2 bug! Bisa menemukannya?)*
 
-**Latihan 3 — Trace Program**  
+**Latihan 3 — Trace Program**
 Ikuti program ini dan tuliskan nilai variabel di setiap langkah:
 
 ```
@@ -1087,6 +1131,7 @@ Tampilkan x, y, z
 ```
 
 ---
+
 ---
 
 # 🏆 PENUTUP & RANGKUMAN AKHIR
@@ -1116,7 +1161,7 @@ Tampilkan x, y, z
 
 ## 🚀 Langkah Selanjutnya
 
-Kamu sudah punya **fondasi yang kuat**!  
+Kamu sudah punya **fondasi yang kuat**!
 Dengan pemahaman ini, kamu siap untuk:
 
 - **Scratch** — platform coding visual yang menyenangkan
@@ -1125,30 +1170,21 @@ Dengan pemahaman ini, kamu siap untuk:
 - **App Development** — membuat aplikasi mobile
 
 > **"The best time to start coding was yesterday. The second best time is now."**
-> 
+>
 > — Setiap programmer yang pernah ada
 
 ---
 
 ## 📚 Kamus Istilah Coding
 
-| Istilah | Arti |
-|---------|------|
-| **Algoritma** | Langkah-langkah berurutan untuk menyelesaikan masalah |
-| **Bug** | Kesalahan dalam program |
-| **Coding/Programming** | Memberikan instruksi kepada komputer |
-| **Computational Thinking** | Cara berpikir untuk menyelesaikan masalah secara sistematis |
-| **Conditional** | Percabangan berdasarkan kondisi |
-| **Debugging** | Proses mencari dan memperbaiki bug |
-| **Dekomposisi** | Memecah masalah besar jadi bagian kecil |
-| **If-Else** | Struktur percabangan jika-maka-kalau tidak |
-| **Loop/Perulangan** | Menjalankan instruksi yang sama berkali-kali |
-| **Pseudocode** | Penulisan algoritma dalam bahasa setengah-formal |
-| **Sequence** | Urutan instruksi dari atas ke bawah |
-| **Sintaks** | Aturan penulisan dalam bahasa pemrograman |
-| **Variabel** | Tempat penyimpanan data dalam program |
+| Manusia | Komputer |
+|---------|----------|
+| Bisa menebak maksud | Tidak bisa menebak sama sekali |
+| Bisa berinisiatif | Hanya mengikuti instruksi |
+| Lambat tapi fleksibel | Sangat cepat tapi kaku |
+| Bisa salah ingat | Tidak pernah salah hitung |0
 
 ---
 
-*Modul Fundamental Coding — Untuk Pelajar SMP*  
+*Modul Fundamental Coding — Untuk Pelajar SMP*
 *Selamat belajar dan selamat menjadi programmer masa depan! 🎉*
